@@ -66,11 +66,15 @@ the first token attempts failed because of the byte order mark and because i was
 
 what i would do next
 
-i would change that default cli password, because the device itself is telling me to. i would turn off tls 1.1 and move the web interface to 443 with a trusted certificate. i would lock the dns resolver down to just the lan subnets. i would disable upnp if it is not needed. i would also block port 27998 and port 37443 from anything that does not need them. and if i want a full shell later i need to find the right shell completion patch for this firmware, and i would only do that on a spare unit, not the live one.
+i would turn off tls 1.1 and move the web interface to 443 with a trusted certificate. i would lock the dns resolver down to just the lan subnets. i would disable upnp if it is not needed. i would also block port 27998 and port 37443 from anything that does not need them. and if i want a full shell later i need to find the right shell completion patch for this firmware, and i would only do that on a spare unit, not the live one.
 
 secrets left out
 
 i left out the hashed password values, the salts, the wireless network names, the device mac address and any public addresses, because this is a public repo. the commands and the steps are here but those device specific values are not. the default credentials are included because they are vendor defaults that are already public and you need them to follow the steps.
+
+changing the cli password
+
+after i got in i changed the cli password away from the default. the command is set userpasswd root and it prompts for the old password then the new one twice. i saved the change with save data. i checked that the new password works and that the old one is rejected. i am not writing the new password here because this repo is public.
 
 what else is in here
 
