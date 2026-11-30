@@ -1,0 +1,11 @@
+# Nmap 7.991 scan initiated Mon Nov 30 11:33:10 2026 as: /usr/lib/nmap/nmap -sU --top-ports 30 -Pn -oN /tmp/opencode/nmap_udp.txt 192.168.100.1
+Nmap scan report for 192.168.100.1
+Host is up (0.024s latency).
+Not shown: 27 closed udp ports (port-unreach)
+PORT     STATE         SERVICE
+53/udp   open          domain
+67/udp   open|filtered dhcps
+1900/udp open|filtered upnp
+MAC Address: xx:xx:xx:xx:xx:xx (Huawei Technologies)
+
+# Nmap done at Mon Nov 30 11:33:36 2026 -- 1 IP address (1 host up) scanned in 25.92 seconds

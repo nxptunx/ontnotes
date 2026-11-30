@@ -1,0 +1,14 @@
+# Nmap 7.991 scan initiated Mon Nov 30 11:35:42 2026 as: /usr/lib/nmap/nmap -sS -p- -T4 -Pn --open -oN /tmp/opencode/nmap_alltcp.txt 192.168.100.1
+Nmap scan report for 192.168.100.1
+Host is up (0.027s latency).
+Not shown: 65526 closed tcp ports (reset), 4 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT      STATE SERVICE
+53/tcp    open  domain
+80/tcp    open  http
+27998/tcp open  unknown
+37443/tcp open  unknown
+37444/tcp open  unknown
+MAC Address: xx:xx:xx:xx:xx:xx (Huawei Technologies)
+
+# Nmap done at Mon Nov 30 11:35:55 2026 -- 1 IP address (1 host up) scanned in 13.33 seconds

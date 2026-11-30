@@ -1,0 +1,32 @@
+login: True
+=== /html/ssmp/cfgfile/cfgfile.asp
+saved /tmp/opencode/fetch_html_ssmp_cfgfile_cfgfile.asp (20199 bytes)
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Pragma" content="no-cache" />
+<script language="JavaScript" src="../../../resource/common/util.js?2022070507282153553184798"></script>
+<script language="JavaScript" src="../../../resource/common/InitForm.asp?2022070507282153553184798"></script>
+<script language="JavaScript" src='../../../Cusjs/InitFormCus.js?2022070507282153553184798'></script>
+<script language="JavaScript" src="../../../resource/english/ssmpdes.js?2022070507282153553184798"></script>
+<script language="JavaScript" src="../../../resource/common/jquery.min.js?2022070507282153553184798"></script>
+<link rel="stylesheet"  href='../../../resource/common/style.css?2022070507282153553184798' type='text/css'>
+<link rel="stylesheet"  href='../../../Cuscss/english/frame.css?2022070507282153553184798' type='text/css'>
+
+<script language="JavaScript" type="text/javascript">
+var aisApFlag= "0";
+var curWebFrame = 'frame_XGPON';
+var UnicomFlag = "0";
+var NormalUpdownCfg = "0";
+var CfgMode ='COMMON4';
+var DBAA1 = "0";
+var curUserType = '0';
+var curLanguage = 'english';
+var sysUserType = '0';
+var dbaa1SuperSysUserType = '2';
+var languageList = 'english';
+var initLanguage = 'english';
+var languageSet = new Array();
+var TableName = "ApInfpInst";
+

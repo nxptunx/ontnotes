@@ -71,3 +71,9 @@ i would change that default cli password, because the device itself is telling m
 secrets left out
 
 i left out the hashed password values, the salts, the wireless network names, the device mac address and any public addresses, because this is a public repo. the commands and the steps are here but those device specific values are not. the default credentials are included because they are vendor defaults that are already public and you need them to follow the steps.
+
+what else is in here
+
+there is a folder called scripts with the little programs i used to do all of this, and a folder called evidence with the raw scan output, the saved web pages and the longer write up. the scripts are normal code so they have capitals and dashes in the flags, the funny lowercase style was only for my notes above.
+
+i did not put my own configuration backup in here. that file has my wireless names, password hashes and salts in it and i did not want a copy of that on the public internet. i also scrubbed the device mac address out of the scan output and the longer write up, and i scrubbed the old one time tokens out of the saved pages. if you want the raw output with the mac back in it, i can add that later.

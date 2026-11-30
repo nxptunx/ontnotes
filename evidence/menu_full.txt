@@ -1,0 +1,15 @@
+login: True
+=== /asp/getMenuArray.asp
+saved /tmp/opencode/fetch_asp_getMenuArray.asp (11354 bytes)
+ [{ name: "Home Page", id: "MainPage", deficon: "images/mainpagedef.jpg", clickicon: "images/mainpagepress.jpg", url: "CustomApp/mainpage.asp" },
+{ name: "One-Click Diagnosis", id: "OntCheck", deficon: "images/checkdef.jpg", clickicon: "images/checkpress.jpg", url: "html/ssmp/maintain/smartdiagnose.asp" },
+{ name: "System Information", id: "Systeminfo", deficon: "images/systemdef.jpg", clickicon: "images/systempress.jpg", url: "html/ssmp/deviceinfo/deviceinfo.asp" , subMenus: [
+{ name: "Device", id: "deviceinfo", deficon: "", clickicon: "", url: "html/ssmp/deviceinfo/deviceinfo.asp" },
+{ name: "WAN", id: "waninfo", deficon: "", clickicon: "", url: "html/bbsp/waninfo/waninfo.asp" },
+{ name: "Optical", id: "opticinfo", deficon: "", clickicon: "", url: "html/amp/opticinfo/opticinfo.asp" },
+{ name: "Service Provisioning Status", id: "bssinfo", deficon: "", clickicon: "", url: "html/ssmp/bss/bssinfo.asp" },
+{ name: "VoIP", id: "voipinfo", deficon: "", clickicon: "", url: "html/voip/status/voipmaintain.asp" },
+{ name: "Eth Port", id: "ethinfo", deficon: "", clickicon: "", url: "html/amp/ethinfo/ethinfo.asp" },
+{ name: "WLAN", id: "wlaninfo", deficon: "", clickicon: "", url: "html/amp/wlaninfo/wlaninfo.asp" },
+{ name: "Home Network", id: "wlancoverinfo", deficon: "", clickicon: "", url: "html/amp/wificoverinfo/wlancoverinfo.asp" },
+{ name: "User Device Information", id: "Menu3_SL_UserDeviceInfo", deficon: "", clickicon: "", url: "html/bbsp/userdevinfo/userdevinfo1.asp" }
