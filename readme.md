@@ -76,6 +76,10 @@ changing the cli password
 
 after i got in i changed the cli password away from the default. the command is set userpasswd root and it prompts for the old password then the new one twice. i saved the change with save data. i checked that the new password works and that the old one is rejected. i am not writing the new password here because this repo is public.
 
+remote access
+
+the ont sits behind carrier nat so a normal port forward on it would not be reachable from the internet. i installed tailscale on the machine that is on the ont lan and logged that machine in. then i set up a small forwarder on its tailscale address that listens on port 2222 and hands the connection to the router ssh port. from any device on my tailnet i can ssh to that tailscale address on port 2222 and get the router cli. i also asked tailscale to advertise the lan subnet, but the forwarder is the part i rely on because this device has odd firewall rules that stop tailscale from adding its own chains. the connect scripts stay outside this public repo because they contain my password. if the machine reboots i run the start script to bring the daemon and the forwarder back.
+
 what else is in here
 
 there is a folder called scripts with the little programs i used to do all of this, and a folder called evidence with the raw scan output, the saved web pages and the longer write up. the scripts are normal code so they have capitals and dashes in the flags, the funny lowercase style was only for my notes above.
